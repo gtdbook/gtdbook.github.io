@@ -8,13 +8,13 @@
     "followers": 1
   },
   "stats": {
-    "repos": 3,
+    "repos": 4,
     "stars": 2,
     "forks": 0,
     "languages": [
       {
         "name": "HTML",
-        "count": 1
+        "count": 2
       },
       {
         "name": "Python",
@@ -47,8 +47,31 @@
       ],
       "stars": 2,
       "forks": 0,
-      "pushed_at": "2026-12-19T02:05:08Z",
+      "pushed_at": "2026-12-20T01:52:47Z",
       "created_at": "2026-10-07T09:57:45Z",
+      "archived": false
+    },
+    {
+      "name": "pi-dashboard",
+      "description": "书房看板：树莓派状态与比特币价格，给 iPad 3 (iOS 9 Safari) 当常亮信息屏",
+      "url": "https://github.com/gtdbook/pi-dashboard",
+      "homepage": "",
+      "topics": [],
+      "language": "HTML",
+      "languages": [
+        {
+          "name": "HTML",
+          "pct": 73.8
+        },
+        {
+          "name": "Python",
+          "pct": 26.2
+        }
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-19T09:09:41Z",
+      "created_at": "2026-12-19T09:09:29Z",
       "archived": false
     },
     {
@@ -85,5 +108,5 @@
       "archived": false
     }
   ],
-  "generated_at": "2026-12-19T04:19:44Z"
+  "generated_at": "2026-12-20T04:00:18Z"
 }
