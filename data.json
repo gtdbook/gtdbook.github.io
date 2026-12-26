@@ -24,6 +24,25 @@
   },
   "repos": [
     {
+      "name": "lifebook",
+      "description": "GTD Book · 私人加密手册（手册+书架+慢病台账，AES-256 密码门）",
+      "url": "https://github.com/gtdbook/lifebook",
+      "homepage": "",
+      "topics": [],
+      "language": "HTML",
+      "languages": [
+        {
+          "name": "HTML",
+          "pct": 100.0
+        }
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-26T04:43:18Z",
+      "created_at": "2026-12-08T03:13:11Z",
+      "archived": false
+    },
+    {
       "name": "self-ops",
       "description": "自运营情报中枢：自动抓取 → 自动处理 → 自动部署（GitHub Actions + Pages），失败自动告警、恢复自动关闭",
       "url": "https://github.com/gtdbook/self-ops",
@@ -47,7 +66,7 @@
       ],
       "stars": 2,
       "forks": 0,
-      "pushed_at": "2026-12-25T03:03:05Z",
+      "pushed_at": "2026-12-26T02:57:08Z",
       "created_at": "2026-10-07T09:57:45Z",
       "archived": false
     },
@@ -75,25 +94,6 @@
       "archived": false
     },
     {
-      "name": "lifebook",
-      "description": "GTD Book · 私人加密手册（手册+书架+慢病台账，AES-256 密码门）",
-      "url": "https://github.com/gtdbook/lifebook",
-      "homepage": "",
-      "topics": [],
-      "language": "HTML",
-      "languages": [
-        {
-          "name": "HTML",
-          "pct": 100.0
-        }
-      ],
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-08T04:50:13Z",
-      "created_at": "2026-12-08T03:13:11Z",
-      "archived": false
-    },
-    {
       "name": "gtdbook",
       "description": "gtdbook 的自运营 GitHub 体系",
       "url": "https://github.com/gtdbook/gtdbook",
@@ -108,5 +108,5 @@
       "archived": false
     }
   ],
-  "generated_at": "2026-12-25T04:59:50Z"
+  "generated_at": "2026-12-26T04:58:27Z"
 }
